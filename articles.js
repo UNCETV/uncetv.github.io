@@ -24,14 +24,3 @@ const NEWS = [
   }
   */
 ];
-const NEWS = [
-  {
-    id: "first-news",
-    category: "政府要闻",
-    title: "UNCE发布新公告",
-    summary: "UNCE公布了一项新的社会管理政策。",
-    content: `UNCE官方发布了最新公告。
-
-具体内容将在此处介绍。`
-  }
-];
